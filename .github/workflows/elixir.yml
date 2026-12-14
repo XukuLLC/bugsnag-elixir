@@ -34,9 +34,9 @@ jobs:
             erlang: "21.3.8"
 
     steps:
-    - uses: actions/checkout@v2
+    - uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
-    - uses: erlef/setup-beam@v1
+    - uses: erlef/setup-beam@54075bcc5e249e4758d363f27d099f55d843f124 # v1
       with:
         otp-version: ${{matrix.erlang}}
         elixir-version: ${{matrix.elixir}}
